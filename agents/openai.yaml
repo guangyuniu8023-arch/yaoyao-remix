@@ -1,4 +1,4 @@
 interface:
-  display_name: "幺幺踩点换主角 · 双素材版"
-  short_description: "直接上传主体照片和参考视频，由平台生成保留原动作与分身的踩点短片"
-  default_prompt: "用 $yaoyao-remix 生成同款。用我上传的照片替换所发视频里的主角和所有分身，保留镜头、节奏与原声。"
+  display_name: "幺幺踩点换主角 · 单图自动取片版"
+  short_description: "只需一张主体照，自动取用幺幺参考片，替换主角和所有分身并保留原片节奏"
+  default_prompt: "用 $yaoyao-remix 把我照片中的主体换进幺幺原片，自动获取视频，保留动作、分身、节奏和原声。"
