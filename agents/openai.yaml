@@ -1,4 +1,4 @@
 interface:
-  display_name: "幺幺踩点换主角 · 原片编辑版"
-  short_description: "发一张主体照，自动获取幺幺原片，按原构图替换所有分身并核对原声"
-  default_prompt: "用 $yaoyao-remix 将我照片中的主角换进幺幺原片，保留高位俯拍、边缘分身、切点和原声。"
+  display_name: "幺幺同款 · 只换主体"
+  short_description: "只发一张主体照，自动取用幺幺视频，保留原片的动作、镜头和声音"
+  default_prompt: "用 $yaoyao-remix 把幺幺原片里的猫和所有分身换成照片中的主体，其他一切保持不变。"
